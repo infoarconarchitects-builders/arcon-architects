@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 100" role="img" aria-labelledby="title">
+<title id="title">Arcon Architects logo</title>
+<g fill="none" stroke="#cda45f" stroke-width="5" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M8 78 L54 20 L99 78 M27 78 L54 45 L80 78"/>
+  <path d="M54 45 V78 M70 58 V78 M86 68 V78"/>
+  <path d="M108 78 V39 L132 20 L156 39 V78 M120 78 V47 L132 37 L144 47 V78"/>
+</g>
+<text x="176" y="51" fill="#f6f2e9" font-family="Arial, Helvetica, sans-serif" font-size="34" letter-spacing="4">ARCON</text>
+<text x="178" y="79" fill="#cda45f" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="7">ARCHITECTS</text>
+</svg>
